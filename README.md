@@ -26,7 +26,7 @@ Validate the HTML code.
 Publish the website in the given URL.
 
 # PROGRAM:
-....
+````
 Restaurant.html 
 <!DOCTYPE html>
 <html lang="en">
@@ -488,7 +488,7 @@ Contact.html
   <footer><p> &copy 2024 KING OF FOODS | All rights reserved</p></footer>
 </body>
 </html>
-....
+````
 # OUTPUT:
 
 ![alt text](<Screenshot (28).png>)
